@@ -1,0 +1,24 @@
+POS SPAREPART MOTOR - VERSI WEB (RINGAN)
+========================================
+
+Isi folder ini adalah aplikasi POS versi web. Ukurannya kecil (<1 MB)
+karena tidak membawa program Electron/Chromium seperti paket Windows.
+
+CARA MENARUH ONLINE (pilih salah satu):
+1) Hosting/cPanel: upload SEMUA isi folder ini ke folder public_html
+   (atau subdomain, mis. pos.tokokamu.com), lalu buka alamatnya di browser.
+2) Netlify Drop (gratis, tanpa daftar dulu): buka app.netlify.com/drop,
+   seret folder ini ke halaman itu, aplikasi langsung online dengan alamat acak.
+3) GitHub Pages / Cloudflare Pages: upload isi folder ini sebagai situs statis.
+
+CARA PAKAI:
+- Buka alamatnya di Chrome (HP atau laptop), buat akun pemilik pertama kali
+  (username + kata sandi), lalu login.
+- Data versi web ini tersimpan LOKAL di browser perangkat masing-masing
+  (bukan di server), jadi data di HP dan di laptop TIDAK otomatis sama.
+  Gunakan menu Pengaturan > Backup Data untuk memindahkan data antar perangkat.
+- Agar terasa seperti aplikasi: Chrome > menu > Instal aplikasi /
+  Tambahkan ke Layar Utama.
+
+Untuk data yang SAMA di semua perangkat (tersimpan di server),
+gunakan versi PHP yang sedang disiapkan Muse.
