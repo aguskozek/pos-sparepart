@@ -1,0 +1,85 @@
+============================================================
+POS SPAREPART MOTOR — VERSI PHP (ONLINE)
+Panduan Instalasi
+============================================================
+
+Versi ini berjalan di hosting (atau di laptop dengan XAMPP)
+dan datanya tersimpan di SERVER (database SQLite), jadi HP
+dan laptop yang membuka alamat yang sama akan melihat data
+yang sama persis.
+
+SYARAT
+------
+- PHP 7.4 atau lebih baru (disarankan PHP 8.x)
+- Ekstensi PHP: pdo_sqlite (umumnya sudah aktif di hosting)
+- Tidak perlu MySQL, tidak perlu membuat database manual.
+  File database dibuat otomatis saat aplikasi pertama dibuka.
+
+------------------------------------------------------------
+CARA 1 — UPLOAD KE HOSTING (cPanel)
+------------------------------------------------------------
+1. Masuk cPanel, buka File Manager.
+2. Buka folder tujuan:
+   - Domain utama      : public_html
+   - Subdomain/subfolder: folder subdomain tersebut
+     (mis. public_html/kasir)
+3. Klik "Upload", pilih file POS-Sparepart-Motor-PHP.zip,
+   tunggu sampai selesai.
+4. Klik kanan file zip tersebut, pilih "Extract" (Ekstrak).
+   Pastikan file-file ini ada di folder tujuan:
+   index.php, api.php, config.php, app.js, style.css,
+   manifest.json, icon.png, folder vendor/, folder data/
+5. Buka alamatnya di browser, contoh:
+   - https://namadomainanda.com/
+   - https://kasir.namadomainanda.com/
+   - https://namadomainanda.com/kasir/
+6. Saat pertama kali dibuka, aplikasi meminta membuat
+   AKUN PEMILIK (username + kata sandi). Buat akun itu —
+   setelah itu aplikasi siap dipakai.
+7. Selesai. Buka alamat yang sama dari HP dan laptop,
+   login dengan akun yang sama, datanya sama.
+
+Catatan folder data/:
+Folder data/ berisi file database dan sudah dilindungi
+.htaccess. Jangan menghapus file .htaccess di dalamnya,
+dan jangan memindahkan file data/ ke tempat lain.
+
+------------------------------------------------------------
+CARA 2 — JALANKAN DI LAPTOP DENGAN XAMPP (Windows)
+------------------------------------------------------------
+1. Pasang XAMPP (https://www.apachefriends.org), lalu
+   jalankan Apache dari XAMPP Control Panel.
+2. Ekstrak zip ini ke folder:
+   C:\xampp\htdocs\pos\
+   (hasilnya ada C:\xampp\htdocs\pos\index.php, dst.)
+3. Buka browser: http://localhost/pos/
+4. Buat akun pemilik saat pertama kali dibuka.
+
+------------------------------------------------------------
+CARA 3 — TES CEPAT DI KOMPUTER (PHP bawaan)
+------------------------------------------------------------
+Bila PHP sudah terpasang, dari folder ini jalankan:
+
+    php -S localhost:8000
+
+lalu buka http://localhost:8000 di browser.
+
+------------------------------------------------------------
+KEAMANAN & TIPS
+------------------------------------------------------------
+- Sangat disarankan memakai HTTPS (SSL aktif di hosting),
+  terutama karena ada halaman login.
+- Lakukan Backup berkala dari menu Pengaturan >
+  Backup & Pulihkan Data. File backup .json itu bisa
+  dipulihkan kembali di menu yang sama.
+- Kata sandi disimpan ter-hash (password_hash) di server,
+  dan database SQLite tidak bisa diunduh dari web karena
+  folder data/ terkunci .htaccess.
+- Untuk mengganti nama toko, logo, ukuran kertas struk
+  (58mm/80mm), dan metode cetak: menu Pengaturan.
+- Cetak Bluetooth langsung hanya bekerja bila browser
+  mendukung Web Bluetooth (Chrome di Android/Windows).
+  Bila tidak, pakai metode Printer Sistem/Epson dan pilih
+  printer pada dialog cetak.
+
+Selamat berjualan!
